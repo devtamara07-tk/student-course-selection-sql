@@ -2,6 +2,10 @@
 
 A small command-line system for managing students, courses and course enrollment, built with Python and SQLite as a class project (簡易學生選課系統). Developed in Google Colab.
 
+## Presentation
+
+[Project presentation (PowerPoint)](SQL_Student%20Course%20Selection.pptx)
+
 ## Features
 
 - Add students and courses, with IDs generated automatically (student IDs like 202603001, course codes like 001)
